@@ -1,0 +1,22 @@
+
+frontend/node_modules/
+backend/__pycache__/
+
+# Never upload local secrets or user documents
+**/.env
+**/.env.*
+**/uploads/
+*.pdf
+*.docx
+.DS_Store
+
+.DS_Store
+**/.env
+**/.env.*
+!**/.env.example
+**/uploads/
+*.pdf
+*.docx
+
+__pycache__/
+**/__pycache__/
