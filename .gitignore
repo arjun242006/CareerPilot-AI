@@ -20,3 +20,4 @@ backend/__pycache__/
 
 __pycache__/
 **/__pycache__/
+frontend/build/
